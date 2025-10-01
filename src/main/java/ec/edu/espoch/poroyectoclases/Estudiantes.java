@@ -1,13 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package ec.edu.espoch.poroyectoclases;
-
-/**
- *
- * @author John Alcivar
- */
-public class Estudiantes {
+public class Estudiantes 
+{
+    public String nombres;
+    public int identificacion;
+    public double promedioNotas;
     
+    public void entrada()
+    {
+        
+    }
+    public void salida()
+    {
+        
+    }
 }

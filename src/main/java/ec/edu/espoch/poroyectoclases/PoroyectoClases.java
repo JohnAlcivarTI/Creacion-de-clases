@@ -1,16 +1,15 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package ec.edu.espoch.poroyectoclases;
-
-/**
- *
- * @author John Alcivar
- */
-public class PoroyectoClases {
-
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
+public class PoroyectoClases 
+{
+    public static void main(String[] args) 
+    {
+        Estudiantes estudianteUno = new Estudiantes();
+        estudianteUno.nombres = "johan";
+        estudianteUno.identificacion = 2243542;
+        estudianteUno.promedioNotas = 10;
+        
+        System.out.println("nombre"+" "+estudianteUno.nombres);
+        System.out.println("identificacion"+" "+estudianteUno.identificacion);
+        System.out.println("promedio"+" "+estudianteUno.promedioNotas);
     }
 }
